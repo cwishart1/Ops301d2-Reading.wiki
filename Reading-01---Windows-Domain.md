@@ -1,0 +1,6 @@
+- They provide network admins a way to manage a large number computers
+- Computers on a domain are controlled through a domain controller
+- Through a domain controller admins can push settings to many computers at once
+- Mainly used in businesses
+- A workgroup is a group of computers on a LAN
+- Computers cannot be configured via a workgroup like they can in a domain
