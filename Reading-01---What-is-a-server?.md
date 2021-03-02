@@ -1,0 +1,6 @@
+- Both windows server and windows 10 look very similar
+- Same desktop, can run the same programs and they share the task view button
+- Windows server includes a suite of server software
+- Windows server edition can support higher end software like 24 TB of ram
+- Excludes many ease of use features like cortana 
+- Windows server licenses are very expensive
