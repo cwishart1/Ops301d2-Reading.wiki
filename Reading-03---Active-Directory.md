@@ -1,0 +1,7 @@
+- Directory service made by Microsoft
+- Introduced in Windows 2000
+- Used for cataloging and organizing among other things in businesses
+- Can store users, groups, computers, shared folders etc
+- Entire server is controlled through two or more Domain Controllers generally
+- Stores network related information such as passwords
+- A simple and reliable way for businesses to control their network
