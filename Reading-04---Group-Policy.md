@@ -1,0 +1,8 @@
+- A feature in windows that lets admins control the working environment of a computer or whole network
+- Can significantly increase security
+- Can protect end users from themselves with the admin restricting computer function
+- Group Policy Object (GPO) is a group of settings that can be created in the management console
+- GPOs can apply to a single domain, including sites and OUs
+- Can ensure your infrastructure is significantly more secure
+- Can be used to deploy updates and patches
+- Not immune to attacks
