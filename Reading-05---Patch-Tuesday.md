@@ -1,0 +1,6 @@
+- Unofficial term for patch day
+- Comes second tuesday of each month
+- Makes it predictable for the sake of administrators 
+- patches are called B updates
+- C and D updates come on the third and fourth weeks respectively
+- Many companies have adopted this schedule to make updates easier for admins
