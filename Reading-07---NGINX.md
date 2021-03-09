@@ -1,0 +1,4 @@
+- Open source software for various web services like making an HTTP server
+- As a webserver it outperforms many competitors like apache and supports all modern components
+- Can be used as a reverse proxy and load balancer to manage incoming traffic
+- Offers extensive documentation on how to manage the tool
