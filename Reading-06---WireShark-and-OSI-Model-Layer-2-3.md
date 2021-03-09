@@ -1,0 +1,8 @@
+- OSI layers- physical. data link, network, transport, session, presentation and application
+- Layer 2 contains MAC and data link sublayers, these make up a PC's address
+- Layer 3 relates to the transference of data between different places
+- Wireshark captures network packets from various sources
+- First it captures packets in real time
+- You can filter captured packets to see more relevant data
+- Wireshark visualizes the packets to make analyzing easier
+- Main use is to trace active network connections 
