@@ -1,0 +1,9 @@
+- All virtual box network types:
+- Not attached- network adapter is installed but has no network connection
+- NAT- default setting, VM can access LAN but the host cannot access the VM
+- NAT network- same as NAT but can host multiple VMs on the same LAN
+- Bridged adapter- essentially runs on the same LAN as host, no restrictions
+- Internal network- cannot be accessed by anything other than other VMs also on internal
+- Host-only adapter- connects VMs like running a cable through them 
+- Generic driver- generic network adapter can be set to UDP tunnel or VDE (virtual distributed network)
+- Port forwarding can be done within virtualbox
