@@ -1,0 +1,8 @@
+- When different parts of a network a separated by devices such as bridges
+- Limit privilege to those who need it
+- Helps protect the network from widespread attacks
+- Boosts performance since not everyone would be on the same network
+- Tons of different types of segmentation like: user net, guest net, IT net, servers by department etc etc
+- Cyber attacks can't spread to everyone if the network is segmented
+- Improved control for security
+- Better analytics for network monitoring
