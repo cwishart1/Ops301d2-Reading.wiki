@@ -1,0 +1,8 @@
+- Refers to a VPN connection between multiple networks
+- VPN tunnel can make computers act as if they are on LAN for accessing local applications or services
+- Many different types of VPNs
+- Remote Access VPN- temporary connection often used to gain access to data servers using IPsec
+- Intranet Site-to-Site- Essentially makes different networks act as one big LAN
+- Extranet Site-to-Site- Often used by collaborating companies to share certain info but not others
+- VPNs are easily scalable
+- Lets employees access data remotely to continue working if one office goes down
