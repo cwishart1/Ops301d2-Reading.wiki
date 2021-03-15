@@ -1,0 +1,6 @@
+- Network address translation
+- Process of translating local Ips to global ones
+- Generally preformed by router
+- Static NAT- single unregistered IP
+- Dynamic NAT- unregistered IP is translated to a registered one
+- Port address translation (PAT) aka NAT overload
