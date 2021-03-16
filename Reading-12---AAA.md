@@ -1,0 +1,7 @@
+- AAA- Authentication, authorization and accounting
+- Authentication- a process where a user can be identified by the network often done by username/password
+- Authorization- after successful authentication, authorization determines what the user can access
+- Accounting- monitors and captures what a user does after the previous steps
+- Can be implemented by local database or ACS server
+- ACS is the most common
+- NAS- network access server
