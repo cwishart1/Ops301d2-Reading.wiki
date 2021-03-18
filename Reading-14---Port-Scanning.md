@@ -1,0 +1,10 @@
+- Checks ports for three statuses, open closed or filtered
+- Valuable for diagnosing network problems
+- Attackers scan ports for possible ways in
+- Scanners send TCP or UDP packets to various ports
+- Scanning techniques:
+- Ping Scan- simplest scan utilizing ICMP packets
+- TCP Half Open- fast scan using ACK packets, aka SYN scan
+- TCP Connect- does entire TCP connection
+- UDP- slower than TCP, used for more specific tasks like requesting DNS
+- Stealth Scan- quiet and harder to trace, obvious choice for attacking targets
